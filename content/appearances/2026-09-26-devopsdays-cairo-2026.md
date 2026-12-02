@@ -14,7 +14,7 @@ event_url = ""
 timezone = "Africa/Cairo"
 virtual = false
 deck = "fdae7fd794355931371c27ecf297e0b47c9f864aeb33bac97b70d27944b5d0ef"
-recording_url = ""
+recording_url = "https://youtu.be/jupS-UrydCI?si=-zI99XOL1J7jSA6t&t=30"
 resources = []
 feedback = []
 place = "cairo-eg"
